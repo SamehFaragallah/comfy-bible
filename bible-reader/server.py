@@ -652,7 +652,7 @@ def webmanifest():
 
 @app.get("/favicon.ico")
 def favicon():
-    # The browser-tab icon, for browsers and tools that only look here (made by tools/make_icons.mjs).
+    # The browser-tab icon, for browsers and tools that only look here (made by tools/make_icons.py).
     return send_from_directory(STATIC / "icons", "favicon.ico", mimetype="image/x-icon", max_age=7 * DAY)
 
 

@@ -1,12 +1,14 @@
 # Comfy Bible
 
+<img src="bible-reader/static/icons/comfy-512.png" width="180" alt="The app's icon: a thick green felt Bible with the name in gold and a lamb asleep on moss">
+
 A calm place to read the Bible or listen to it, with each word lit up as it's spoken. It has cinematic scenes, background
 music and nature sounds, verse pictures to share, and any language bible.com has. Live at **https://bible.samehf.com**.
 
 | Folder | What |
 |---|---|
 | `bible-reader/` | The app: a small Python server and a web page with no build step. Its README covers every feature and how it works |
-| `tools/` | What made its icons, music, videos and word timings |
+| `tools/` | What made its icons (full size in `tools/icon/`), music, videos and word timings |
 | `NIVUK/`, `AVD/` | When each word is spoken in the English (NIVUK) and Arabic (Van Dyck) recordings. Only times, no Bible text or sound |
 
 ## Run it on a Mac

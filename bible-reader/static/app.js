@@ -1996,7 +1996,7 @@
     if (!('mediaSession' in navigator) || !S.chapter || typeof MediaMetadata === 'undefined') return;
     const ch = S.chapter, mk = mediaKind(), it = mk ? sceneItem(mk) : null;
     const art = it ? [{ src: '/static/' + ((it.files || {}).poster || (it.files || {}).portrait), sizes: '1080x1920', type: 'image/webp' }]
-      : [{ src: '/static/icons/comfy-512.png', sizes: '512x512', type: 'image/png' }];
+      : [{ src: '/static/icons/comfy-512.png?v=2', sizes: '512x512', type: 'image/png' }];
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: ch.reference,
@@ -2408,7 +2408,7 @@
     let picture = null, icon = null;
     try { picture = await bgPicture(SH.bg, fmt); } catch (e) { picture = null; }
     await shareFonts(`${tl.slice(SH.from, SH.to + 1).map(v => v.text).join(' ')} ${ch.reference}`, arabic);
-    if (prefs.share.brand) { try { icon = await loadImg('/static/icons/comfy-192.png'); } catch (e) { icon = null; } }
+    if (prefs.share.brand) { try { icon = await loadImg('/static/icons/comfy-small-96.png?v=1'); } catch (e) { icon = null; } }
     if (job !== SH.job) return;
     const res = paintShare(canvas, { format: fmt, from: SH.from, to: SH.to, bg: SH.bg, picture, brand: !!prefs.share.brand, icon });
     if (res.overflow && SH.to > SH.from) {
