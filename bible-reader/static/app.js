@@ -1630,7 +1630,7 @@
   const curLang = () => (S.version && S.version.lang) || 'eng';
 
   async function loadVersions(lang) {
-    if (S.versions && S.versionsLang === lang) return S.versions;
+    if (S.versions && S.versions.length && S.versionsLang === lang) return S.versions;  // (an empty list is asked for again)
     let list = [];
     try { list = (await getJSON(`/api/versions?lang=${encodeURIComponent(lang)}`)).versions || []; } catch (e) { list = []; }
     S.versions = list;

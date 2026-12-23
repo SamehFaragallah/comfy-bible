@@ -57,7 +57,8 @@ OFFLINE = os.environ.get("BIBLE_OFFLINE") == "1"
 AUDIO_API = "https://www.bible.com/api/bible/audio?usfm={usfm}&versionId={vid}"
 TEXT_API = "https://nodejs.bible.com/api/bible/chapter/3.1?id={vid}&reference={usfm}"
 VERSION_API = "https://www.bible.com/api/bible/version/{vid}"
-VERSIONS_API = "https://www.bible.com/api/bible/versions?language_tag={lang}&type=all"
+# (www.bible.com/api/bible/versions gave the same list until 23 December 2026; it answers 404 now)
+VERSIONS_API = "https://nodejs.bible.com/api/bible/versions/3.1?language_tag={lang}&type=all"
 CONFIG_API = "https://www.bible.com/api/bible/configuration"  # every language, with its default version
 LANG_TAG = re.compile(r"^[A-Za-z0-9_-]{2,16}$")
 
@@ -430,11 +431,13 @@ def versions():
     if not LANG_TAG.match(lang):
         abort(400, "Unknown language.")
     try:
-        items, _ = cached("versions2", lang, VERSIONS_API.format(lang=lang), DAY, slim_versions)
+        items, source = cached("versions2", lang, VERSIONS_API.format(lang=lang), DAY, slim_versions)
     except Exception:
         local = local_version() if lang == LANG else None
         items = [{"id": DEFAULT_VERSION, "abbreviation": local["abbreviation"], "title": local["title"], "audioCount": 1}] if local else []
-    return json_response({"versions": items}, max_age=3600)
+        source = "saved"
+    # an empty or saved-copy answer shouldn't stick in the browser: bible.com may be back a minute later
+    return json_response({"versions": items}, max_age=3600 if items and source in ("live", "cache") else 0)
 
 
 @app.get("/api/version/<int:vid>")
