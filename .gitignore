@@ -1,0 +1,43 @@
+# This repository is public. These stay out of it.
+
+# Bible text and recordings, which belong to their publishers. Only the word timings and the list of books are in Git
+/NIVUK/**
+!/NIVUK/*/
+!/NIVUK/version.json
+!/NIVUK/*/*.words.json
+/AVD/**
+!/AVD/*/
+!/AVD/version.json
+!/AVD/*/*.words.json
+*.mp3
+*.opus
+*.text.json
+*.sqlite
+/bible-reader/data/
+/bible-reader/cache/
+/promo/
+
+# Songs that aren't free to share, and the list that names them
+/bible-reader/static/music/local.json
+/bible-reader/static/music/fangs-slowed.m4a
+/bible-reader/static/music/its-been-a-long-long-time*.m4a
+/bible-reader/static/music/idea-10-slowed-reverb.m4a
+/bible-reader/static/music/qkthr.m4a
+
+# Made again by tools/make_music_levels.py (560 MB)
+/bible-reader/static/music/levels/
+
+# The server it runs on, and the scripts that fetch whole Bibles
+/bible-reader/deploy/
+/bible-com-audio-api.md
+/download_bible_audio.py
+/download_bible_text.py
+
+# Computers' own files
+.venv*/
+__pycache__/
+node_modules/
+.deploy-list
+.DS_Store
+xcuserdata/
+.env*

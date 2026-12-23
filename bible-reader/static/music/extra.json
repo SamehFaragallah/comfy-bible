@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gymnopedie-slowed-reverb",
+    "title": "Gymnopédie No. 1 (Slowed + Reverb)",
+    "artist": "Kevin MacLeod",
+    "file": "music/gymnopedie-slowed-reverb.m4a",
+    "duration_seconds": 222.7,
+    "mood": "slowed-piano",
+    "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Gymnopedie No. 1\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. https://creativecommons.org/licenses/by/4.0/ (Changes: slowed down, reverb added, loudness-normalized and re-encoded to AAC.)"
+  },
+  {
+    "id": "impromptu-slowed-reverb",
+    "title": "Meditation Impromptu (Slowed + Reverb)",
+    "artist": "Kevin MacLeod",
+    "file": "music/impromptu-slowed-reverb.m4a",
+    "duration_seconds": 289.6,
+    "mood": "slowed-piano",
+    "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100162",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Meditation Impromptu 02\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. https://creativecommons.org/licenses/by/4.0/ (Changes: slowed down, reverb added, loudness-normalized and re-encoded to AAC.)"
+  }
+]

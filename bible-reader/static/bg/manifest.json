@@ -1,0 +1,544 @@
+[
+ {
+  "id": "beach-sunset-silhouette",
+  "type": "image",
+  "title": "Golden sunset on a wet beach",
+  "mood": "sunset-beach",
+  "files": {
+   "portrait": "bg/beach-sunset-silhouette-p.webp",
+   "landscape": "bg/beach-sunset-silhouette-l.webp"
+  },
+  "author": "Leekko Lens",
+  "source_url": "https://www.pexels.com/photo/silhouettes-on-beach-during-stunning-sunset-30812057/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Leekko Lens on Pexels"
+ },
+ {
+  "id": "misty-pine-forest",
+  "type": "image",
+  "title": "Misty pine forest",
+  "mood": "misty-forest",
+  "files": {
+   "portrait": "bg/misty-pine-forest-p.webp",
+   "landscape": "bg/misty-pine-forest-l.webp"
+  },
+  "author": "eberhard grossgasteiger",
+  "source_url": "https://www.pexels.com/photo/misty-forest-canopy-with-dense-fog-in-morning-31612225/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by eberhard grossgasteiger on Pexels"
+ },
+ {
+  "id": "snowy-cabin-night",
+  "type": "image",
+  "title": "Snowy cabin under the stars",
+  "mood": "snowy-night",
+  "files": {
+   "portrait": "bg/snowy-cabin-night-p.webp",
+   "landscape": "bg/snowy-cabin-night-l.webp"
+  },
+  "author": "Amel Uzunovic",
+  "source_url": "https://www.pexels.com/photo/snowy-cabin-under-starry-night-sky-35924788/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Amel Uzunovic on Pexels"
+ },
+ {
+  "id": "cumulus-green-field",
+  "type": "image",
+  "title": "Towering clouds over a green field",
+  "mood": "clouds",
+  "files": {
+   "portrait": "bg/cumulus-green-field-p.webp",
+   "landscape": "bg/cumulus-green-field-l.webp"
+  },
+  "author": "fitri nur",
+  "source_url": "https://www.pexels.com/photo/green-grass-field-under-the-cloudy-blue-sky-12048550/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by fitri nur on Pexels"
+ },
+ {
+  "id": "milky-way-mountains",
+  "type": "image",
+  "title": "Milky Way over the mountains",
+  "mood": "starry-night",
+  "files": {
+   "portrait": "bg/milky-way-mountains-p.webp",
+   "landscape": "bg/milky-way-mountains-l.webp"
+  },
+  "author": "Daniel Torobekov",
+  "source_url": "https://www.pexels.com/photo/starry-night-sky-in-kyrgyzstan-s-mountains-39876995/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Daniel Torobekov on Pexels"
+ },
+ {
+  "id": "pink-sunset-pines",
+  "type": "image",
+  "title": "Pink sunset behind the pines",
+  "mood": "pink-sunset",
+  "files": {
+   "portrait": "bg/pink-sunset-pines-p.webp",
+   "landscape": "bg/pink-sunset-pines-l.webp"
+  },
+  "author": "Alexey Demidov",
+  "source_url": "https://www.pexels.com/photo/silhouette-of-trees-during-sunset-9949087/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Alexey Demidov on Pexels"
+ },
+ {
+  "id": "foggy-valley-dawn",
+  "type": "image",
+  "title": "Foggy valley at dawn",
+  "mood": "foggy-valley",
+  "files": {
+   "portrait": "bg/foggy-valley-dawn-p.webp",
+   "landscape": "bg/foggy-valley-dawn-l.webp"
+  },
+  "author": "Nikola Tomašić",
+  "source_url": "https://www.pexels.com/photo/misty-dawn-landscape-with-layered-hills-29026305/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Nikola Tomašić on Pexels"
+ },
+ {
+  "id": "mammatus-pink-sky",
+  "type": "image",
+  "title": "Pink mammatus clouds at dusk",
+  "mood": "clouds",
+  "files": {
+   "portrait": "bg/mammatus-pink-sky-p.webp",
+   "landscape": "bg/mammatus-pink-sky-l.webp"
+  },
+  "author": "Eleana Melidis",
+  "source_url": "https://www.pexels.com/photo/a-town-at-sunset-9794399/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Eleana Melidis on Pexels"
+ },
+ {
+  "id": "light-rays-mountains",
+  "type": "image",
+  "title": "Light breaking over the mountains",
+  "mood": "light-rays",
+  "files": {
+   "portrait": "bg/light-rays-mountains-p.webp",
+   "landscape": "bg/light-rays-mountains-l.webp"
+  },
+  "author": "VANNGO Ng",
+  "source_url": "https://www.pexels.com/photo/moody-mountain-landscape-with-dramatic-sun-rays-38504251/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by VANNGO Ng on Pexels"
+ },
+ {
+  "id": "snowy-village-stars",
+  "type": "image",
+  "title": "Snowy village glowing under the stars",
+  "mood": "snowy-night",
+  "files": {
+   "portrait": "bg/snowy-village-stars-p.webp",
+   "landscape": "bg/snowy-village-stars-l.webp"
+  },
+  "author": "Sven Pieren",
+  "source_url": "https://www.pexels.com/photo/houses-on-snow-covered-mountain-during-night-time-6326264/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Sven Pieren on Pexels"
+ },
+ {
+  "id": "glacier-lake",
+  "type": "image",
+  "title": "Turquoise glacier lake",
+  "mood": "mountain-lake",
+  "files": {
+   "portrait": "bg/glacier-lake-p.webp",
+   "landscape": "bg/glacier-lake-l.webp"
+  },
+  "author": "The Six",
+  "source_url": "https://www.pexels.com/photo/scenic-view-of-joffre-lakes-in-british-columbia-38844246/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by The Six on Pexels"
+ },
+ {
+  "id": "autumn-mountainside",
+  "type": "image",
+  "title": "Golden autumn mountainside",
+  "mood": "autumn",
+  "files": {
+   "portrait": "bg/autumn-mountainside-p.webp",
+   "landscape": "bg/autumn-mountainside-l.webp"
+  },
+  "author": "eberhard grossgasteiger",
+  "source_url": "https://www.pexels.com/photo/scenic-view-of-the-mountains-701449/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by eberhard grossgasteiger on Pexels"
+ },
+ {
+  "id": "red-maple-sunlight",
+  "type": "image",
+  "title": "Red maple leaves in the sun",
+  "mood": "autumn",
+  "files": {
+   "portrait": "bg/red-maple-sunlight-p.webp",
+   "landscape": "bg/red-maple-sunlight-l.webp"
+  },
+  "author": "Thắng Văn",
+  "source_url": "https://www.pexels.com/photo/autumn-leaves-under-the-sun-10998142/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Thắng Văn on Pexels"
+ },
+ {
+  "id": "calm-sea-reflection",
+  "type": "image",
+  "title": "Calm sea reflecting the sky",
+  "mood": "ocean",
+  "files": {
+   "portrait": "bg/calm-sea-reflection-p.webp",
+   "landscape": "bg/calm-sea-reflection-l.webp"
+  },
+  "author": "Mikhail Nilov",
+  "source_url": "https://www.pexels.com/photo/a-calm-sea-under-a-blue-sky-with-white-clouds-8333086/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Mikhail Nilov on Pexels"
+ },
+ {
+  "id": "aurora-lake",
+  "type": "image",
+  "title": "Aurora over a winter lake",
+  "mood": "aurora",
+  "files": {
+   "portrait": "bg/aurora-lake-p.webp",
+   "landscape": "bg/aurora-lake-l.webp"
+  },
+  "author": "Funky Fresh Traveles",
+  "source_url": "https://www.pexels.com/photo/dawn-by-the-stream-26646276/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Funky Fresh Traveles on Pexels"
+ },
+ {
+  "id": "rain-window-forest",
+  "type": "image",
+  "title": "Rain on the window, green forest beyond",
+  "mood": "rain",
+  "files": {
+   "portrait": "bg/rain-window-forest-p.webp",
+   "landscape": "bg/rain-window-forest-l.webp"
+  },
+  "author": "Tường Chopper",
+  "source_url": "https://www.pexels.com/photo/raindrops-on-window-overlooking-lush-green-forest-38663879/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Tường Chopper on Pexels"
+ },
+ {
+  "id": "daisy-meadow",
+  "type": "image",
+  "title": "Daisy meadow in the hills",
+  "mood": "meadow",
+  "files": {
+   "portrait": "bg/daisy-meadow-p.webp",
+   "landscape": "bg/daisy-meadow-l.webp"
+  },
+  "author": "Cumâli GÖL",
+  "source_url": "https://www.pexels.com/photo/daisy-field-in-lush-green-valley-under-blue-sky-38162560/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Cumâli GÖL on Pexels"
+ },
+ {
+  "id": "golden-wheat-sunset",
+  "type": "image",
+  "title": "Golden sunset over the wheat",
+  "mood": "golden-hour",
+  "files": {
+   "portrait": "bg/golden-wheat-sunset-p.webp",
+   "landscape": "bg/golden-wheat-sunset-l.webp"
+  },
+  "author": "Marek Piwnicki",
+  "source_url": "https://www.pexels.com/photo/sunset-over-the-grain-fields-12966804/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Photo by Marek Piwnicki on Pexels"
+ },
+ {
+  "id": "sunset-sea-loop",
+  "type": "video",
+  "title": "Golden sunset over the sea",
+  "mood": "sunset",
+  "files": {
+   "portrait": "bg/sunset-sea-loop-p.mp4",
+   "landscape": "bg/sunset-sea-loop-l.mp4",
+   "poster": "bg/sunset-sea-loop-poster.webp"
+  },
+  "author": "Fatih Berat Örer",
+  "source_url": "https://www.pexels.com/video/serene-sunset-over-calm-ocean-waters-32539931/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Fatih Berat Örer on Pexels"
+ },
+ {
+  "id": "clouds-timelapse-loop",
+  "type": "video",
+  "title": "Drifting clouds timelapse",
+  "mood": "clouds",
+  "files": {
+   "portrait": "bg/clouds-timelapse-loop-p.mp4",
+   "landscape": "bg/clouds-timelapse-loop-l.mp4",
+   "poster": "bg/clouds-timelapse-loop-poster.webp"
+  },
+  "author": "宇 梁",
+  "source_url": "https://www.pexels.com/video/serene-clouds-in-the-blue-sky-timelapse-33227529/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by 宇 梁 on Pexels"
+ },
+ {
+  "id": "snow-forest-loop",
+  "type": "video",
+  "title": "Snow falling in a winter forest",
+  "mood": "snow",
+  "files": {
+   "portrait": "bg/snow-forest-loop-p.mp4",
+   "landscape": "bg/snow-forest-loop-l.mp4",
+   "poster": "bg/snow-forest-loop-poster.webp"
+  },
+  "author": "Joshua Woroniecki",
+  "source_url": "https://www.pexels.com/video/heavy-snowfall-in-winter-forest-19642634/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Joshua Woroniecki on Pexels"
+ },
+ {
+  "id": "rain-window-loop",
+  "type": "video",
+  "title": "Rain on the window",
+  "mood": "rain",
+  "files": {
+   "portrait": "bg/rain-window-loop-p.mp4",
+   "landscape": "bg/rain-window-loop-l.mp4",
+   "poster": "bg/rain-window-loop-poster.webp"
+  },
+  "author": "Jose Gabriel Ortega Castro",
+  "source_url": "https://www.pexels.com/video/raindrops-on-a-glass-window-5517022/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Jose Gabriel Ortega Castro on Pexels"
+ },
+ {
+  "id": "aurora-loop",
+  "type": "video",
+  "title": "Northern lights timelapse",
+  "mood": "aurora",
+  "files": {
+   "portrait": "bg/aurora-loop-p.mp4",
+   "landscape": "bg/aurora-loop-l.mp4",
+   "poster": "bg/aurora-loop-poster.webp"
+  },
+  "author": "T Honkamies",
+  "source_url": "https://www.pexels.com/video/northern-lights-timelapse-28492331/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by T Honkamies on Pexels"
+ },
+ {
+  "id": "meadow-wind-loop",
+  "type": "video",
+  "title": "Meadow grass in the breeze",
+  "mood": "meadow",
+  "files": {
+   "portrait": "bg/meadow-wind-loop-p.mp4",
+   "landscape": "bg/meadow-wind-loop-l.mp4",
+   "poster": "bg/meadow-wind-loop-poster.webp"
+  },
+  "author": "정규송 Nui MALAMA",
+  "source_url": "https://www.pexels.com/video/serene-green-field-with-gentle-breeze-32157424/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by 정규송 Nui MALAMA on Pexels"
+ },
+ {
+  "id": "ocean-waves-loop",
+  "type": "video",
+  "title": "Gentle ocean waves",
+  "mood": "ocean",
+  "files": {
+   "portrait": "bg/ocean-waves-loop-p.mp4",
+   "landscape": "bg/ocean-waves-loop-l.mp4",
+   "poster": "bg/ocean-waves-loop-poster.webp"
+  },
+  "author": "정규송 Nui MALAMA",
+  "source_url": "https://www.pexels.com/video/calm-ocean-waves-in-bright-sunlight-34964457/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by 정규송 Nui MALAMA on Pexels"
+ },
+ {
+  "id": "ocean-waves-beach-loop",
+  "type": "video",
+  "title": "Gentle waves on a quiet sandy beach",
+  "mood": "ocean",
+  "files": {
+   "portrait": "bg/ocean-waves-beach-loop-p.mp4",
+   "landscape": "bg/ocean-waves-beach-loop-l.mp4",
+   "poster": "bg/ocean-waves-beach-loop-poster.webp"
+  },
+  "author": "정규송 Nui MALAMA",
+  "source_url": "https://www.pexels.com/video/serene-beach-waves-on-a-sunny-day-36301470/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by 정규송 Nui MALAMA on Pexels"
+ },
+ {
+  "id": "forest-stream-loop",
+  "type": "video",
+  "title": "Clear stream flowing through a green forest",
+  "mood": "stream",
+  "files": {
+   "portrait": "bg/forest-stream-loop-p.mp4",
+   "landscape": "bg/forest-stream-loop-l.mp4",
+   "poster": "bg/forest-stream-loop-poster.webp"
+  },
+  "author": "I Am Sorin",
+  "source_url": "https://www.pexels.com/video/landscape-with-stream-in-forest-9661896/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by I Am Sorin on Pexels"
+ },
+ {
+  "id": "forest-waterfall-loop",
+  "type": "video",
+  "title": "Cascading waterfall in a lush green forest",
+  "mood": "waterfall",
+  "files": {
+   "portrait": "bg/forest-waterfall-loop-p.mp4",
+   "landscape": "bg/forest-waterfall-loop-l.mp4",
+   "poster": "bg/forest-waterfall-loop-poster.webp"
+  },
+  "author": "I Am Sorin",
+  "source_url": "https://www.pexels.com/video/waterfalls-cascading-through-rocks-8468523/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by I Am Sorin on Pexels"
+ },
+ {
+  "id": "rain-on-pond-loop",
+  "type": "video",
+  "title": "Rain falling on a pond around a mossy rock",
+  "mood": "rain",
+  "files": {
+   "portrait": "bg/rain-on-pond-loop-p.mp4",
+   "landscape": "bg/rain-on-pond-loop-l.mp4",
+   "poster": "bg/rain-on-pond-loop-poster.webp"
+  },
+  "author": "Healing Rain Sounds 치유의 비",
+  "source_url": "https://www.pexels.com/video/serene-rock-in-rain-dappled-pond-35650123/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Healing Rain Sounds 치유의 비 on Pexels"
+ },
+ {
+  "id": "misty-mountain-forest-loop",
+  "type": "video",
+  "title": "Mist drifting over a pine-forested mountain valley",
+  "mood": "mist",
+  "files": {
+   "portrait": "bg/misty-mountain-forest-loop-p.mp4",
+   "landscape": "bg/misty-mountain-forest-loop-l.mp4",
+   "poster": "bg/misty-mountain-forest-loop-poster.webp"
+  },
+  "author": "Alex Moliski",
+  "source_url": "https://www.pexels.com/video/misty-pines-in-washington-national-forest-28903381/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Alex Moliski on Pexels"
+ },
+ {
+  "id": "sunlight-through-trees-loop",
+  "type": "video",
+  "title": "Low sun shining through tall forest trees",
+  "mood": "forest",
+  "files": {
+   "portrait": "bg/sunlight-through-trees-loop-p.mp4",
+   "landscape": "bg/sunlight-through-trees-loop-l.mp4",
+   "poster": "bg/sunlight-through-trees-loop-poster.webp"
+  },
+  "author": "Everett Bumstead",
+  "source_url": "https://www.pexels.com/video/serene-forest-sunset-through-tall-trees-37121718/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Everett Bumstead on Pexels"
+ },
+ {
+  "id": "milky-way-stars-loop",
+  "type": "video",
+  "title": "Milky Way and starry night sky timelapse",
+  "mood": "stars",
+  "files": {
+   "portrait": "bg/milky-way-stars-loop-p.mp4",
+   "landscape": "bg/milky-way-stars-loop-l.mp4",
+   "poster": "bg/milky-way-stars-loop-poster.webp"
+  },
+  "author": "Luz Calor Som",
+  "source_url": "https://www.pexels.com/video/time-lapse-of-a-beautiful-deep-starry-sky-28112530/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by Luz Calor Som on Pexels"
+ },
+ {
+  "id": "lake-at-dawn-loop",
+  "type": "video",
+  "title": "Calm lake shore at dawn with gentle ripples",
+  "mood": "lake",
+  "files": {
+   "portrait": "bg/lake-at-dawn-loop-p.mp4",
+   "landscape": "bg/lake-at-dawn-loop-l.mp4",
+   "poster": "bg/lake-at-dawn-loop-poster.webp"
+  },
+  "author": "K",
+  "source_url": "https://www.pexels.com/video/tranquil-lakeside-at-dawn-with-gentle-waves-31007582/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by K on Pexels"
+ },
+ {
+  "id": "autumn-leaves-loop",
+  "type": "video",
+  "title": "Sunlit autumn leaves swaying in a light breeze",
+  "mood": "autumn",
+  "files": {
+   "portrait": "bg/autumn-leaves-loop-p.mp4",
+   "landscape": "bg/autumn-leaves-loop-l.mp4",
+   "poster": "bg/autumn-leaves-loop-poster.webp"
+  },
+  "author": "K",
+  "source_url": "https://www.pexels.com/video/a-fall-foliage-5652678/",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "attribution": "Video by K on Pexels"
+ },
+ {
+  "id": "bougainvillea-flowers-loop",
+  "type": "video",
+  "title": "Pink bougainvillea flowers swaying against a blue sky",
+  "mood": "flowers",
+  "files": {
+   "portrait": "bg/bougainvillea-flowers-loop-p.mp4",
+   "landscape": "bg/bougainvillea-flowers-loop-l.mp4",
+   "poster": "bg/bougainvillea-flowers-loop-poster.webp"
+  },
+  "author": "Mixkit",
+  "source_url": "https://mixkit.co/free-stock-video/pink-flowers-wave-in-the-breeze-1168/",
+  "license": "Mixkit Stock Video Free License",
+  "license_url": "https://mixkit.co/license/#videoFree",
+  "attribution": "Video from Mixkit"
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "Comfy Bible",
+  "short_name": "Comfy Bible",
+  "description": "Read and listen to the Bible verse by verse, with calm music and cinematic scenes.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#15130F",
+  "theme_color": "#15130F",
+  "icons": [
+    {
+      "src": "/static/icons/comfy-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/comfy-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icons/comfy-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

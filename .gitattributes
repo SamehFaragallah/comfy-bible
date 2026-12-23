@@ -1,0 +1,8 @@
+# Unix line endings whatever computer checked it out
+* text=auto eol=lf
+*.m4a binary
+*.mp4 binary
+*.webp binary
+*.png binary
+*.ico binary
+*.woff2 binary
